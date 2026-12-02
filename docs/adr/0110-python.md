@@ -78,6 +78,8 @@ Sources:
 
 ## Decision
 
+Python is the language of the repo, so no other language is compared, and Python has no runner-up, per [ADR-0002](0002-tool-adoption.md).
+
 uv owns the virtual environment in `.venv/`, and the dev shell holds its Python. uv uses that Python and never downloads one, through `UV_PYTHON` and `UV_PYTHON_DOWNLOADS=never` in `tabkit.env`.
 
 A wheel with native code links against the C++ runtime and zlib. The dev shell puts both on `LD_LIBRARY_PATH`, so a wheel such as `numpy` loads.
