@@ -12,6 +12,10 @@ default:
 setup:
     nix develop --command uv sync --locked
 
+# Fetch every tool of the dev shell now, before work offline. Otherwise each one is fetched on its first use
+tools-fetch: in-shell
+    tabkit-tools fetch
+
 # Run the app
 run: in-shell
     uv run python src/main.py
