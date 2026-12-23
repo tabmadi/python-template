@@ -98,8 +98,15 @@
 
           # uv uses the Python of the dev shell and never downloads one. A wheel with native code
           # finds the C++ runtime and zlib, which a Nix Python does not give it.
+          # Scripts and uv call Python by these names before its first fetch, per tabkit ADR-1500.
+          tabkit.programs.python3 = [
+            "python3"
+            "python"
+          ];
+
           tabkit.env = {
-            UV_PYTHON = "${python}/bin/python3";
+            # A name, so uv finds the Python stub on PATH and the shell fetches no Python on entry.
+            UV_PYTHON = "python3";
             UV_PYTHON_DOWNLOADS = "never";
             LD_LIBRARY_PATH = lib.makeLibraryPath [
               pkgs.stdenv.cc.cc.lib
