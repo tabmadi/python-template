@@ -1,6 +1,7 @@
 # ADR-0110: Python
 
 - **Status:** Accepted
+- **Related:** [ADR-0002](0002-tool-adoption.md), [ADR-0100](0100-toolchain.md)
 - **Decides:** uv, ruff, pyrefly, and pytest are the Python tools, and uv2nix builds the environment of `uv.lock` for the checks.
 
 ## Context
