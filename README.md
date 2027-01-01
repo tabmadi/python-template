@@ -1,6 +1,6 @@
 # Python Template
 
-A template for a Python application. It uses the `src` layout, `uv` for the environment, `ruff` with every rule enabled, `pyrefly` for types, and `pytest`. It starts from [github-project-template](https://github.com/tabmadi/github-project-template), so it has the same hooks, CI gate, and documentation convention.
+A template for a Python application. It uses the `src` layout, `uv` for the environment, `ruff` with every rule enabled, `pyrefly` for types, and `pytest`. It starts from [github-project-template](https://github.com/tabmadi/github-project-template), so it has the same hooks, quality gate, and documentation convention.
 
 ## Stack
 
